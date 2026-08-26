@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WolfDesk1.pgPrincipal"
+             Title="Home"
+             BackgroundColor="#DCE3EE">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="0" WidthRequest="420" HorizontalOptions="Center">
+
+            <VerticalStackLayout BackgroundColor="#0A1A33" Padding="24,50,24,24" Spacing="4">
+                <Label Text="Olá, Eduardo" TextColor="White" FontAttributes="Bold" FontSize="18"/>
+                <Label Text="WolfDesk" TextColor="#4A90E2" FontAttributes="Bold" FontSize="24"/>
+            </VerticalStackLayout>
+
+
+            <VerticalStackLayout Padding="20,24" Spacing="16">
+
+                <HorizontalStackLayout Spacing="14">
+                    <Frame BackgroundColor="White" CornerRadius="16" Padding="16" WidthRequest="150" HasShadow="True">
+                        <Frame.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="AbrirChamado_Tapped"/>
+                        </Frame.GestureRecognizers>
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="🎧" FontSize="20"/>
+                            <Label Text="Abrir chamado" FontAttributes="Bold" TextColor="#122A4D"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame BackgroundColor="White" CornerRadius="16" Padding="16" WidthRequest="150" HasShadow="True">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="💻" FontSize="20"/>
+                            <Label Text="Equipamentos" FontAttributes="Bold" TextColor="#122A4D"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </HorizontalStackLayout>
+
+                <HorizontalStackLayout Spacing="14">
+                    <Frame BackgroundColor="White" CornerRadius="16" Padding="16" WidthRequest="150" HasShadow="True">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="📊" FontSize="20"/>
+                            <Label Text="Dashboard" FontAttributes="Bold" TextColor="#122A4D"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Frame BackgroundColor="White" CornerRadius="16" Padding="16" WidthRequest="150" HasShadow="True">
+                        <VerticalStackLayout Spacing="6">
+                            <Label Text="📜" FontSize="20"/>
+                            <Label Text="Certificados" FontAttributes="Bold" TextColor="#122A4D"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </HorizontalStackLayout>
+
+                <Label Text="Chamados recentes" FontAttributes="Bold" TextColor="#122A4D" FontSize="15"/>
+
+                <Frame BackgroundColor="White" CornerRadius="16" Padding="16" HasShadow="True">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="🖨️ Impressora — Andamento" TextColor="#122A4D"/>
+                        <Label Text="🖥️ Servidor — Resolvido" TextColor="#122A4D"/>
+                        <Label Text="💻 Notebook — Em análise" TextColor="#122A4D"/>
+                    </VerticalStackLayout>
+                </Frame>
+
+                <Label Text="Projeto por: Eduardo e Leonardo"
+                       FontSize="11" TextColor="Gray" HorizontalOptions="Center"/>
+
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

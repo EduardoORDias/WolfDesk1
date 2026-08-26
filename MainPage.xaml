@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WolfDesk1.MainPage"
+             BackgroundColor="#0A1A33">
+    <StackLayout VerticalOptions="Center" HorizontalOptions="Center">
+        <Image x:Name="imgWolf"
+               Source="wolfdesk.png"
+               HeightRequest="180"
+               HorizontalOptions="Center"/>
+
+        <Label Text="WolfDesk"
+               TextColor="White"
+               HorizontalOptions="Center"
+               FontSize="30"/>
+
+        <Image x:Name="imgEspada"
+               Source="espada.png"
+               HeightRequest="60"
+               HorizontalOptions="Center"/>
+    </StackLayout>
+</ContentPage>

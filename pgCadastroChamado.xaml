@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WolfDesk1.pgCadastroChamado"
+             Title="Abrir chamado"
+             BackgroundColor="#DCE3EE">
+
+    <ScrollView>
+        <VerticalStackLayout HorizontalOptions="Center" Padding="20" WidthRequest="420" Spacing="0">
+
+            <Label Text="Abrir chamado" TextColor="#0A1A33" FontAttributes="Bold" FontSize="22"
+                   HorizontalOptions="Center" Margin="0,10,0,20"/>
+
+            <VerticalStackLayout Spacing="14">
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Título do chamado" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Entry x:Name="txtTitulo" TextColor="Black" PlaceholderColor="Gray"
+                               Placeholder="Ex: Impressora não liga"/>
+                    </Frame>
+                    <Label x:Name="lblValidationTitulo" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Descrição do problema" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Editor x:Name="txtDescricao" TextColor="Black" PlaceholderColor="Gray"
+                                Placeholder="Descreva com detalhes..." HeightRequest="70"/>
+                    </Frame>
+                    <Label x:Name="lblValidationDescricao" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Categoria (Hardware, Software, Rede ou Outros)" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Entry x:Name="txtCategoria" TextColor="Black" PlaceholderColor="Gray"
+                               Placeholder="Ex: Hardware"/>
+                    </Frame>
+                    <Label x:Name="lblValidationCategoria" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Prioridade (Baixa, Média, Alta ou Urgente)" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Entry x:Name="txtPrioridade" TextColor="Black" PlaceholderColor="Gray"
+                               Placeholder="Ex: Alta"/>
+                    </Frame>
+                    <Label x:Name="lblValidationPrioridade" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Setor" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Entry x:Name="txtSetor" TextColor="Black" PlaceholderColor="Gray"
+                               Placeholder="Ex: Financeiro"/>
+                    </Frame>
+                    <Label x:Name="lblValidationSetor" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Nome do solicitante" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Entry x:Name="txtNome" TextColor="Black" PlaceholderColor="Gray"
+                               Placeholder="Nome completo"/>
+                    </Frame>
+                    <Label x:Name="lblValidationNome" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="E-mail do solicitante" TextColor="#122A4D" FontAttributes="Bold" FontSize="13"/>
+                    <Frame BackgroundColor="White" BorderColor="#B7C4D9" CornerRadius="10"
+                           Padding="12,4" HasShadow="False">
+                        <Entry x:Name="txtEmail" TextColor="Black" PlaceholderColor="Gray"
+                               Placeholder="seuemail@exemplo.com" Keyboard="Email"/>
+                    </Frame>
+                    <Label x:Name="lblValidationEmail" TextColor="#f34336" FontSize="12" IsVisible="False"/>
+                </VerticalStackLayout>
+
+                <Button Text="Salvar"
+                        BackgroundColor="#4A90E2"
+                        TextColor="White"
+                        CornerRadius="10"
+                        HeightRequest="46"
+                        Clicked="btnSalvar_Clicked"
+                        Margin="0,10,0,20"/>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

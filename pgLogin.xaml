@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WolfDesk1.pgLogin"
+             BackgroundColor="#0A1A33"
+             NavigationPage.HasNavigationBar="False">
+
+    <StackLayout HorizontalOptions="Center"
+                 VerticalOptions="CenterAndExpand">
+
+        <Image Source="wolfdesk.png" HeightRequest="80" HorizontalOptions="Center" Margin="0,0,0,10"/>
+        <Label Text="WolfDesk" TextColor="White" FontAttributes="Bold" FontSize="24"
+               HorizontalOptions="Center" Margin="0,0,0,16"/>
+
+        <Frame BackgroundColor="#122A4D" BorderColor="#4A90E2">
+            <StackLayout>
+
+                <Label Text="Usuário:" TextColor="White"
+                       HorizontalTextAlignment="Start"/>
+                <Entry x:Name="txtUsuario"
+                       WidthRequest="220"
+                       TextColor="White"
+                       ClearButtonVisibility="WhileEditing"/>
+                <Label x:Name="lblValidationUsuario"
+                       Text="* Informe o usuário."
+                       TextColor="#f34336"
+                       FontSize="12"
+                       IsVisible="False"/>
+
+                <Label Text="Senha:" TextColor="White"
+                       HorizontalTextAlignment="Start"/>
+                <Entry x:Name="txtSenha"
+                       WidthRequest="220"
+                       TextColor="White"
+                       IsPassword="True"
+                       ClearButtonVisibility="WhileEditing"/>
+                <Label x:Name="lblValidationSenha"
+                       Text="* Informe a senha."
+                       TextColor="#f34336"
+                       FontSize="12"
+                       IsVisible="False"/>
+
+                <Button Text="Entrar"
+                        BackgroundColor="#4A90E2"
+                        TextColor="White"
+                        Clicked="btnEntrar_Clicked"
+                        Margin="0,10,0,0"/>
+            </StackLayout>
+        </Frame>
+    </StackLayout>
+</ContentPage>
